@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+
+# Dataset
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Checkpoints
+checkpoints/
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
